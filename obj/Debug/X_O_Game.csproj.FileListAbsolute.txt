@@ -1,0 +1,7 @@
+D:\C#_Projects\X_O_Game\X_O_Game\bin\Debug\X_O_Game.exe.config
+D:\C#_Projects\X_O_Game\X_O_Game\bin\Debug\X_O_Game.exe
+D:\C#_Projects\X_O_Game\X_O_Game\bin\Debug\X_O_Game.pdb
+D:\C#_Projects\X_O_Game\X_O_Game\obj\Debug\X_O_Game.csproj.AssemblyReference.cache
+D:\C#_Projects\X_O_Game\X_O_Game\obj\Debug\X_O_Game.csproj.CoreCompileInputs.cache
+D:\C#_Projects\X_O_Game\X_O_Game\obj\Debug\X_O_Game.exe
+D:\C#_Projects\X_O_Game\X_O_Game\obj\Debug\X_O_Game.pdb
